@@ -12,8 +12,8 @@
 
 <ul>
   <li>32 anos; São José dos Campos - SP;
-  <li>Estudante de ADS, FATEC-SJC;
-  <li>Analista de Suporte Jr
+  <li>Estudante na InfNet;
+  <li>Analista TechOps N2
 </ul>
 
 ## Habilidades:
